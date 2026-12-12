@@ -1,0 +1,17 @@
+[gd_resource type="Resource" script_class="EnemyData" load_steps=2 format=3]
+
+[ext_resource type="Script" path="res://scripts/data/enemy_data.gd" id="1"]
+
+[resource]
+script = ExtResource("1")
+max_hp = 90
+damage = 12
+speed_mul = 1.0
+chase_speed = 2.05
+lunge_speed = 9.5
+windup_time = 0.6
+lunge_time = 0.3
+recover_time = 0.55
+body_scale = 1.0
+trigger_distance = 13.0
+attack_distance = 2.75

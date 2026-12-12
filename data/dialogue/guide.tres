@@ -1,0 +1,16 @@
+[gd_resource type="Resource" script_class="DialogueData" load_steps=2 format=3]
+
+[ext_resource type="Script" path="res://scripts/data/dialogue_data.gd" id="1"]
+
+[resource]
+script = ExtResource("1")
+speaker = "引路人 · 归"
+prompt_text = "引路人"
+lines = Array[String](["过了这道月门，就出了雾隐山道。", "灯落之后，山外还有很长的夜路。", "你提的灯，记得带在身上。", "灯只有一盏。带走，还是留下，到了月门前再定。"])
+body_scale = 0.98
+tint = Color(1, 0.92, 0.82, 1)
+kind = "elder"
+position_x = 94.0
+z_offset = 1.8
+ground_z_offset = 1.8
+ground_lift = 0.2

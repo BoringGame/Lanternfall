@@ -1,0 +1,16 @@
+[gd_resource type="Resource" script_class="DialogueData" load_steps=2 format=3]
+
+[ext_resource type="Script" path="res://scripts/data/dialogue_data.gd" id="1"]
+
+[resource]
+script = ExtResource("1")
+speaker = "守灯人 · 沅"
+prompt_text = "守灯人"
+lines = Array[String](["灯落之夜，山道上的灯要一盏一盏点亮。", "四盏石灯，一盏都不能少。", "点齐了，山门的雾才会散。去吧。"])
+body_scale = 1.05
+tint = Color(0.92, 0.92, 0.98, 1)
+kind = "elder"
+position_x = -28.2
+z_offset = -0.6
+ground_z_offset = 1.6
+ground_lift = 0.2

@@ -1,0 +1,31 @@
+[gd_resource type="Resource" script_class="PlayerData" load_steps=2 format=3]
+
+[ext_resource type="Script" path="res://scripts/data/player_data.gd" id="1"]
+
+[resource]
+script = ExtResource("1")
+max_hp = 100
+max_stamina = 100.0
+speed = 4.6
+accel = 38.0
+friction = 34.0
+jump_velocity = 9.4
+gravity = 30.0
+attack_duration = 0.34
+attack_cooldown = 0.46
+attack_hit_time = 0.21
+heavy_hit_time = 0.24
+attack_range = 2.4
+attack_z_half = 1.5
+heavy_z_half = 1.95
+attack_y_half = 2.2
+attack_damage = 34
+heavy_damage = 65
+heavy_range = 3.2
+dash_cost = 25.0
+heavy_cost = 30.0
+burst_cooldown = 8.0
+burst_damage = 40
+burst_radius = 4.5
+input_buffer = 0.12
+coyote_time = 0.1

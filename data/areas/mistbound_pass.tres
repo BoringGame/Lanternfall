@@ -1,0 +1,16 @@
+[gd_resource type="Resource" script_class="AreaData" load_steps=2 format=3]
+
+[ext_resource type="Script" path="res://scripts/data/area_data.gd" id="1"]
+
+[resource]
+script = ExtResource("1")
+player_spawn_x = -29.3
+shadow_xs = Array[float]([-4.0, 6.0, 22.0])
+core_spots = Array[Vector3]([Vector3(28, 0, 0.7)])
+core_heal = 30
+boss_x = 52.5
+peak_crow_xs = Array[float]([76.0, 88.0])
+spirit_lantern_xs = Array[float]([-20.6, -5.0, 6.5, 25.0])
+shrine_x = 14.0
+shrine_z_offset = -2.2
+guide_x = 94.0

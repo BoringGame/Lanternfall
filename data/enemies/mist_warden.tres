@@ -1,0 +1,23 @@
+[gd_resource type="Resource" script_class="EnemyData" load_steps=2 format=3]
+
+[ext_resource type="Script" path="res://scripts/data/enemy_data.gd" id="1"]
+
+[resource]
+script = ExtResource("1")
+display_name = "守 雾 者"
+subtitle = "雾 山 · 守 门 人"
+max_hp = 300
+damage = 12
+chase_speed = 2.3
+lunge_speed = 10.5
+windup_time = 0.65
+lunge_time = 0.32
+recover_time = 0.6
+shock_windup = 0.95
+shock_time = 0.5
+roar_time = 1.0
+tide_windup_time = 0.9
+tide_time = 0.5
+trigger_distance = 15.0
+shock_damage = 14
+shock_radius = 7.5

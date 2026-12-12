@@ -1,0 +1,16 @@
+[gd_resource type="Resource" script_class="DialogueData" load_steps=2 format=3]
+
+[ext_resource type="Script" path="res://scripts/data/dialogue_data.gd" id="1"]
+
+[resource]
+script = ExtResource("1")
+speaker = "阿萤"
+prompt_text = "阿萤"
+lines = Array[String](["妈妈说，灯亮着的时候，影子就不敢出来。", "你的灯好亮呀！可以借我看看吗？", "……嗯！等我长大了，也要当守灯人。"])
+body_scale = 0.72
+tint = Color(1, 0.96, 0.94, 1)
+kind = "girl"
+position_x = 12.0
+z_offset = -1.1
+ground_z_offset = -2.2
+ground_lift = 0.0

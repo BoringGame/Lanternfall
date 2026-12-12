@@ -1,0 +1,20 @@
+[gd_resource type="Resource" script_class="EnemyData" load_steps=2 format=3]
+
+[ext_resource type="Script" path="res://scripts/data/enemy_data.gd" id="1"]
+
+[resource]
+script = ExtResource("1")
+display_name = "雾 鸦"
+subtitle = "山 道 · 哨 兵"
+max_hp = 70
+damage = 8
+hover_speed = 3.2
+aim_time = 0.7
+fire_time = 0.16
+recover_time = 1.4
+body_scale = 1.0
+trigger_distance = 14.0
+keep_min = 4.2
+keep_max = 8.0
+altitude = 2.45
+bolt_speed = 10.0
