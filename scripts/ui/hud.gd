@@ -70,8 +70,8 @@ func setup(p: Player, t: Terrain, d: Diorama) -> void:
 	terrain = t
 	diorama = d
 
-	ui_font = load("res://assets/fonts/msyh.ttc")
-	ui_font_bold = load("res://assets/fonts/msyhbd.ttc")
+	ui_font = load("res://assets/fonts/NotoSansSC-Regular.otf")
+	ui_font_bold = load("res://assets/fonts/NotoSansSC-Bold.tres")
 	if ui_font == null:
 		ui_font = ThemeDB.fallback_font
 	if ui_font_bold == null:
@@ -129,6 +129,9 @@ func setup(p: Player, t: Terrain, d: Diorama) -> void:
 
 
 func _boost_font_oversampling(font: Font) -> void:
+	if font is FontVariation:
+		_boost_font_oversampling((font as FontVariation).base_font)
+		return
 	var ff := font as FontFile
 	if ff:
 		ff.oversampling = 2.0

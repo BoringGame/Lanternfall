@@ -34,14 +34,17 @@ func _ready() -> void:
 	get_viewport().size_changed.connect(_fit)
 	mouse_filter = Control.MOUSE_FILTER_STOP
 	visible = false
-	_font = load("res://assets/fonts/msyh.ttc")
-	_font_bold = load("res://assets/fonts/msyhbd.ttc")
+	_font = load("res://assets/fonts/NotoSansSC-Regular.otf")
+	_font_bold = load("res://assets/fonts/NotoSansSC-Bold.tres")
 	_boost_font_oversampling(_font)
 	_boost_font_oversampling(_font_bold)
 	_build()
 
 
 func _boost_font_oversampling(font: Font) -> void:
+	if font is FontVariation:
+		_boost_font_oversampling((font as FontVariation).base_font)
+		return
 	var ff := font as FontFile
 	if ff:
 		ff.oversampling = 2.0

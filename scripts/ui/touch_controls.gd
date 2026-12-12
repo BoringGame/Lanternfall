@@ -92,7 +92,7 @@ func _ready() -> void:
 	size = get_viewport_rect().size
 	get_viewport().size_changed.connect(_fit)
 	mouse_filter = Control.MOUSE_FILTER_IGNORE
-	_font = load("res://assets/fonts/msyhbd.ttc")
+	_font = load("res://assets/fonts/NotoSansSC-Bold.tres")
 	_base_visible = DisplayServer.is_touchscreen_available() or OS.has_feature("mobile")
 	_build()
 	visible = _base_visible
